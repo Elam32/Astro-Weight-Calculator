@@ -1,0 +1,151 @@
+/* Base styles (applies to all planets) */
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+padding: 400px;
+transition: background 0.6s ease, color 0.6s ease;
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.8); /* translucent white background */
+  padding: 40px;
+  border-radius: 20px;
+  display: inline-block;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  margin: auto;
+}
+
+
+input, select, button {
+padding: 10px;
+margin: 10px;
+border-radius: 16px;
+border: none;
+font-size: 16px;
+}
+
+button {
+cursor: pointer;
+font-weight: bold;
+}
+
+/* Output box */
+#output {
+margin-top: 20px;
+font-size: 20px;
+font-weight: bold;
+}
+
+/* ---------------- Planet Themes ---------------- */
+
+/* Earth */
+body.earth-theme {
+background-image: url("planet_earth.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #09521f;
+
+}
+
+/* Mars */
+body.mars-theme {
+background-image: url("planet_Mars.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #b14c19;
+}
+
+/* Jupiter */
+body.jupiter-theme {
+background-image: url("planet_Jupiter.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #070f68;
+}
+
+/* Saturn */
+body.saturn-theme {
+background-image: url("planet_Saturn.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #594706;
+}
+
+/* Neptune */
+body.neptune-theme {
+background-image: url("planet_Neptune.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #111112;
+}
+
+/* Uranus */
+body.uranus-theme {
+background-image: url("planet_Uranus.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #0cb7eb;
+}
+
+/* Pluto */
+body.pluto-theme {
+background-image: url("120795.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #000000;
+}
+
+/* Moon */
+body.moon-theme {
+background-image: url("planet_moon.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #565a57;
+}
+
+/* Mercury */
+body.mercury-theme {
+background-image: url("planet_Mercury.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #060975;
+}
+
+/* Venus */
+body.venus-theme {
+background-image: url("planet_Venus.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #a85511;
+}
+
+/* Sun */
+body.sun-theme {
+background-image: url("planet_Sun.jpg");  /* change path to your image */
+background-size: cover;      /* make it fill the screen */
+background-repeat: no-repeat;/* prevent tiling */
+background-attachment: fixed;/* make it stay still while scrolling */
+background-position: center; /* keep it centered */
+color: #c60606;
+}
